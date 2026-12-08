@@ -33,4 +33,4 @@ Python, Excel, JavaScript, Streamlit, Google Looker Studio.
 
 Contact
 ======
-The best way to reach me is through [LinkedIn](https://www.linkedin.com/in/gabriel-che) or by e-mail at [galsheikh7@gmail.com](mailto:galsheikh7@gmail.com). You can also download my [CV](https://drive.google.com/file/d/1Kwurd2P7dcaYDtQTMv_uCHG0mj1oR-C7/view).
+The best way to reach me is through [LinkedIn](https://www.linkedin.com/in/gabriel-che) or by e-mail at [galsheikh7@gmail.com](mailto:galsheikh7@gmail.com). You can also download my [CV](files/Gabriel Che Resume.pdf).
