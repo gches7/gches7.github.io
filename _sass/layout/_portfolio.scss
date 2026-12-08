@@ -82,3 +82,44 @@
     font-size: $type-size-6;
   }
 }
+
+/* ==========================================================================
+   CV page
+   ========================================================================== */
+
+.cv {
+  h2 {
+    margin-top: 1.5em;
+    padding-bottom: 0.2em;
+    border-bottom: 1px solid var(--global-border-color);
+    font-size: $type-size-4;
+    text-transform: uppercase;
+  }
+
+  ul {
+    margin-top: 0.3em;
+  }
+}
+
+.cv-entry {
+  margin-bottom: 1em;
+}
+
+.cv-entry-title {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0 1em;
+  margin-bottom: 0.3em;
+}
+
+.cv-date {
+  color: var(--global-text-color-light);
+  white-space: nowrap;
+}
+
+.cv-skills {
+  list-style: none;
+  margin-left: 0;
+  padding-left: 0;
+}
