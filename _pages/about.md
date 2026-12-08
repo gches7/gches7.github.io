@@ -25,7 +25,7 @@ Selected projects
 - **[Winner Horses Prediction](https://github.com/gches7/winner_horses)**: ML models (SVM, logistic regression, random forest, KNN) that predict race winners for a horse breeder, with a Streamlit interface.
 - **Organizational Culture Diagnosis Automation**: automated report generation for a culture survey, cutting about 8 hours of manual work to roughly 3 minutes.
 
-See the full list on the [Portfolio](/portfolio/) page.
+See the full list on the [Finance](/finance/), [Data Science](/data-science/) and [Robotics](/robotics/) pages.
 
 Tools
 ======

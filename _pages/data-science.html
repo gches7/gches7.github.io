@@ -1,0 +1,151 @@
+---
+layout: single
+title: "Data Science"
+permalink: /data-science/
+author_profile: true
+---
+
+{% assign img = "/images/portfolio/" | prepend: site.baseurl %}
+
+<div class="portfolio">
+
+<article class="portfolio-project">
+  <h2>Winner horses prediction</h2>
+  <div class="portfolio-gallery">
+    <figure><a href="{{ img }}horses-roc.png"><img src="{{ img }}horses-roc.png" alt="ROC/AUC Analysis" loading="lazy"></a><figcaption>ROC/AUC Analysis</figcaption></figure>
+    <figure><a href="{{ img }}horses-features.png"><img src="{{ img }}horses-features.png" alt="Feature importance analysis" loading="lazy"></a><figcaption>Feature importance analysis</figcaption></figure>
+    <figure><a href="{{ img }}horses-ui.jpg"><img src="{{ img }}horses-ui.jpg" alt="Streamlit UI" loading="lazy"></a><figcaption>Streamlit UI</figcaption></figure>
+  </div>
+  <p>Sample project to showcase to a horse breeder the use of machine learning techniques to predict race winner horses based on external factors.</p>
+
+  <h3>Key techniques applied</h3>
+  <ul>
+    <li>Machine learning models: SVM Classifier, Logistic Regression, Random Forest Classifier/Regressor, KNN Classifier</li>
+    <li>Model selection: Analyzed several model evaluation metrics to find the model that best fit the client's criteria for feature importance, as well as accuracy and predictive performance.</li>
+    <li>Normality test: Conducted Shapiro-Wilk's normality test to evaluate the need to apply scaling on numerical features.</li>
+    <li>User interface: Built an easy-to-use UI, enabling the client to interact with the model.</li>
+  </ul>
+
+  <h3>Results</h3>
+  <ul>
+    <li>Model with good predictive performance and best feature importance selection based on the client's needs.</li>
+  </ul>
+  <p>Github repository: <a href="https://github.com/gches7/winner_horses.git">Winner horses prediction</a></p>
+</article>
+
+<article class="portfolio-project">
+  <h2>Marketing Funnel Optimizer</h2>
+  <div class="portfolio-gallery single">
+    <figure><a href="{{ img }}funnel.jpg"><img src="{{ img }}funnel.jpg" alt="Marketing Funnel Optimizer" loading="lazy"></a></figure>
+  </div>
+  <p>Project developed to optimize the marketing funnel of a financial consultant launching digital products. The funnel consisted of three main steps, each correlated with the others. The goal was to simulate risks during the product launch process, obtain optimized parameters for budget allocation, and analyze the sensitivity of the strategy to specific parameters.</p>
+
+  <h3>Key techniques applied</h3>
+  <ul>
+    <li>Operations research: Implementation of the funnel as a linear program, finding optimal solutions for budget allocation, profit and cost functions.</li>
+    <li>User interface: Built an easy-to-use UI with Streamlit, enabling the client to interact with the model, simulate scenarios, and adapt the strategy in real time.</li>
+    <li>Parameterized simulation: Development of a flexible simulation model to explore different parameter configurations.</li>
+    <li>Simulated taxes and conversion metrics.</li>
+  </ul>
+
+  <h3>Results</h3>
+  <ul>
+    <li>Delivered an in-depth view and simulation of the complete marketing funnel, providing a preview of profits at each step and across the entire funnel.</li>
+    <li>Achieved optimized budget allocation.</li>
+    <li>Provided insights into strategy adaptation and goals for the ad campaign, focusing on maximizing conversions while minimizing budget.</li>
+  </ul>
+  <p>Github repository: <a href="https://github.com/gches7/funnel_optimizer.git">Marketing funnel optimizer</a></p>
+</article>
+
+<article class="portfolio-project">
+  <h2>Strategic Cocoa Market Analysis</h2>
+  <div class="portfolio-gallery single">
+    <figure><a href="{{ img }}cocoa.png"><img src="{{ img }}cocoa.png" alt="Strategic Cocoa Market Analysis" loading="lazy"></a></figure>
+  </div>
+  <p>This project delivers an in-depth analysis of the cocoa market in Brazil and globally, demonstrating a real-world application of statistical modeling, time series forecasting, and BI methodologies in market analysis to extract actionable insights from public data from IBGE (Brazilian Institute of Geography and Statistics). It highlights how data-driven insights optimize decision-making in agriculture and commodity markets.</p>
+
+  <h3>Key techniques applied</h3>
+  <ul>
+    <li>Descriptive Statistics: Calculating mean, standard deviation, and variation coefficients to assess production stability.</li>
+    <li>Pearson Correlation: Identifying dependencies between key variables, such as planted area, yield, and climate conditions.</li>
+    <li>Time Series Analysis &amp; Seasonality Detection: Decomposing historical data (additive model) and applying partial autocorrelation function to uncover cyclical production patterns and price fluctuations.</li>
+    <li>Linear Regression: Identify data behavior throughout time.</li>
+  </ul>
+
+  <h3>Key findings</h3>
+  <ul>
+    <li>Main seasonality cycles through the year.</li>
+    <li>Planted area, yield and stock prices are signaling a sector rebound.</li>
+    <li>Climate variability (El Niño) and crop diseases significantly impact productivity.</li>
+    <li>Cocoa prices surged +191% in 2024, driven by global production deficits.</li>
+  </ul>
+  <p>
+    View the full document: <a href="https://drive.google.com/file/d/1or0s4yDLC_Hnp4a_rs4mmQGiF3iHw91w/view?usp=sharing">Strategic Cocoa Market Analysis</a><br>
+    Github repository: <a href="https://github.com/gches7/cocoa_market_research.git">Cocoa Market Research</a><br>
+    <em>Available temporarily only in Portuguese (translation in progress).</em>
+  </p>
+</article>
+
+<article class="portfolio-project">
+  <h2>Market Analysis of Consortia in Brazil</h2>
+  <div class="portfolio-gallery">
+    <figure><a href="{{ img }}consortia-1.png"><img src="{{ img }}consortia-1.png" alt="Market Analysis of Consortia in Brazil" loading="lazy"></a></figure>
+    <figure><a href="{{ img }}consortia-2.png"><img src="{{ img }}consortia-2.png" alt="Market Analysis of Consortia in Brazil" loading="lazy"></a></figure>
+    <figure><a href="{{ img }}consortia-3.png"><img src="{{ img }}consortia-3.png" alt="Market Analysis of Consortia in Brazil" loading="lazy"></a></figure>
+  </div>
+  <p>This project presents a comprehensive analysis of the consortia market in Brazil based on public data from IBGE and Central Bank of Brazil, highlighting the main administrators, the most financed goods, and market trends. The study utilizes data analysis and Business Intelligence (BI) techniques to identify key industry patterns and provide actionable insights.</p>
+
+  <h3>Key techniques applied</h3>
+  <ul>
+    <li>Exploratory Data Analysis (EDA): Identification of trends in consortia participation and administrator performance.</li>
+    <li>Time Series Analysis: Evaluation of +61% growth in consortia adoption (2020-2024) due to macroeconomic factors.</li>
+    <li>Market Segmentation: Classification of the most popular financed goods and regional market trends.</li>
+    <li>Linear Regression: Identify data behavior throughout time.</li>
+  </ul>
+  <p>
+    View the full document: <a href="https://drive.google.com/file/d/1VG4uTklaXDe9uhPHK2cVNHoW-EkwR-SI/view?usp=sharing">Market Analysis of Consortia in Brazil</a><br>
+    Github repository: <a href="https://github.com/gches7/consortia_brazil.git">Consortia in Brazil</a><br>
+    <em>Available temporarily only in Portuguese (translation in progress).</em>
+  </p>
+</article>
+
+<article class="portfolio-project">
+  <h2>Organizational Culture Diagnosis Automation</h2>
+  <div class="portfolio-gallery single">
+    <figure><a href="{{ img }}culture.png"><img src="{{ img }}culture.png" alt="Organizational Culture Diagnosis Automation" loading="lazy"></a></figure>
+  </div>
+  <p>An implementation of Richard Barrett's methodology on internal organizational culture survey requested by a HR consulting company. The survey aims to identify key flaws and points to improve organizational culture and better work environment on companies.</p>
+
+  <h3>Key techniques applied</h3>
+  <ul>
+    <li>Plotting: designing and personalizing previous built graphs according to client's needs.</li>
+    <li>Recursive matricial operations: designed and implemented an recursive logic to store respondents' scores (recognizing  dynamically questions blocks) and apply matricial operations to get to their final score on the diagnosis.</li>
+    <li>Report automation.</li>
+    <li>ETL.</li>
+  </ul>
+
+  <h3>Results</h3>
+  <ul>
+    <li>Turned 8h of work to build the report into 3 minutes to use a web tool and get the diagnosis results.</li>
+    <li>Enhanced visualizations compared to the previous version of the report.</li>
+    <li>Provided a more flexible multiplatform web tool to report the company diagnosis.</li>
+  </ul>
+</article>
+
+<article class="portfolio-project">
+  <h2>London Real State Management Dashboard</h2>
+  <div class="portfolio-gallery single">
+    <figure><a href="{{ img }}london-dashboard.png"><img src="{{ img }}london-dashboard.png" alt="London Real State Management Dashboard" loading="lazy"></a></figure>
+  </div>
+  <p>Sample dashboard built with public London real estate data on Google Looker Studio.</p>
+  <ul>
+    <li>Data filtering and visualization.</li>
+    <li>Exploratory analysis.</li>
+  </ul>
+  <p>
+    Dashboard: <a href="https://lookerstudio.google.com/reporting/d4933993-be68-4135-a14c-edf05d436e0e">London Real Estate Management Dashboard</a><br>
+    Data: <a href="https://www.kaggle.com/datasets/oktayrdeki/houses-in-london">Houses in London (Kaggle)</a>
+  </p>
+</article>
+
+</div>
