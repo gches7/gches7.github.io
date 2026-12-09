@@ -1,0 +1,156 @@
+---
+layout: single
+title: "Data Science"
+permalink: /data-science/
+author_profile: true
+---
+
+{% assign img = "/images/portfolio/" | prepend: site.baseurl %}
+
+<div class="portfolio" markdown="1">
+
+## Strategic Cocoa Market Analysis
+
+<div class="portfolio-media-side" markdown="1">
+<figure class="portfolio-media" markdown="0"><a href="{{ img }}cocoa.png"><img src="{{ img }}cocoa.png" alt="Strategic Cocoa Market Analysis" loading="lazy"></a></figure>
+<div class="portfolio-media-text" markdown="1">
+
+This project delivers an in-depth analysis of the cocoa market in Brazil and globally, demonstrating a real-world application of statistical modeling, time series forecasting, and BI methodologies in market analysis to extract actionable insights from public data from IBGE (Brazilian Institute of Geography and Statistics). It highlights how data-driven insights optimize decision-making in agriculture and commodity markets.
+
+### Key techniques applied
+
+- Descriptive Statistics: Calculating mean, standard deviation, and variation coefficients to assess production stability.
+- Pearson Correlation: Identifying dependencies between key variables, such as planted area, yield, and climate conditions.
+- Time Series Analysis & Seasonality Detection: Decomposing historical data (additive model) and applying partial autocorrelation function to uncover cyclical production patterns and price fluctuations.
+- Linear Regression: Identify data behavior throughout time.
+
+### Key findings
+
+- Main seasonality cycles through the year.
+- Planted area, yield and stock prices are signaling a sector rebound.
+- Climate variability (El Niño) and crop diseases significantly impact productivity.
+- Cocoa prices surged +191% in 2024, driven by global production deficits.
+
+View the full document: [Strategic Cocoa Market Analysis](https://drive.google.com/file/d/1or0s4yDLC_Hnp4a_rs4mmQGiF3iHw91w/view?usp=sharing)\\
+Github repository: [Cocoa Market Research](https://github.com/gches7/cocoa_market_research.git)\\
+*Available temporarily only in Portuguese (translation in progress).*
+
+</div>
+</div>
+
+---
+
+## Marketing Funnel Optimizer
+
+<div class="portfolio-media-side" markdown="1">
+<figure class="portfolio-media" markdown="0"><a href="{{ img }}funnel.jpg"><img src="{{ img }}funnel.jpg" alt="Marketing Funnel Optimizer" loading="lazy"></a></figure>
+<div class="portfolio-media-text" markdown="1">
+
+Project developed to optimize the marketing funnel of a financial consultant launching digital products. The funnel consisted of three main steps, each correlated with the others. The goal was to simulate risks during the product launch process, obtain optimized parameters for budget allocation, and analyze the sensitivity of the strategy to specific parameters.
+
+### Key techniques applied
+
+- Operations research: Implementation of the funnel as a linear program, finding optimal solutions for budget allocation, profit and cost functions.
+- User interface: Built an easy-to-use UI with Streamlit, enabling the client to interact with the model, simulate scenarios, and adapt the strategy in real time.
+- Parameterized simulation: Development of a flexible simulation model to explore different parameter configurations.
+- Simulated taxes and conversion metrics.
+
+### Results
+
+- Delivered an in-depth view and simulation of the complete marketing funnel, providing a preview of profits at each step and across the entire funnel.
+- Achieved optimized budget allocation.
+- Provided insights into strategy adaptation and goals for the ad campaign, focusing on maximizing conversions while minimizing budget.
+
+Github repository: [Marketing funnel optimizer](https://github.com/gches7/funnel_optimizer.git)
+
+</div>
+</div>
+
+---
+
+## Organizational Culture Diagnosis Automation
+
+<div class="portfolio-gallery single">
+  <figure><a href="{{ img }}culture.png"><img src="{{ img }}culture.png" alt="Organizational Culture Diagnosis Automation" loading="lazy"></a></figure>
+</div>
+
+An implementation of Richard Barrett's methodology on internal organizational culture survey requested by a HR consulting company. The survey aims to identify key flaws and points to improve organizational culture and better work environment on companies.
+
+### Key techniques applied
+
+- Plotting: designing and personalizing previous built graphs according to client's needs.
+- Recursive matricial operations: designed and implemented an recursive logic to store respondents' scores (recognizing  dynamically questions blocks) and apply matricial operations to get to their final score on the diagnosis.
+- Report automation.
+- ETL.
+
+### Results
+
+- Turned 8h of work to build the report into 3 minutes to use a web tool and get the diagnosis results.
+- Enhanced visualizations compared to the previous version of the report.
+- Provided a more flexible multiplatform web tool to report the company diagnosis.
+
+---
+
+## Winner horses prediction
+
+<div class="portfolio-gallery">
+  <figure><a href="{{ img }}horses-roc.png"><img src="{{ img }}horses-roc.png" alt="ROC/AUC Analysis" loading="lazy"></a><figcaption>ROC/AUC Analysis</figcaption></figure>
+  <figure><a href="{{ img }}horses-features.png"><img src="{{ img }}horses-features.png" alt="Feature importance analysis" loading="lazy"></a><figcaption>Feature importance analysis</figcaption></figure>
+  <figure><a href="{{ img }}horses-ui.jpg"><img src="{{ img }}horses-ui.jpg" alt="Streamlit UI" loading="lazy"></a><figcaption>Streamlit UI</figcaption></figure>
+</div>
+
+Sample project to showcase to a horse breeder the use of machine learning techniques to predict race winner horses based on external factors.
+
+### Key techniques applied
+
+- Machine learning models: SVM Classifier, Logistic Regression, Random Forest Classifier/Regressor, KNN Classifier
+- Model selection: Analyzed several model evaluation metrics to find the model that best fit the client's criteria for feature importance, as well as accuracy and predictive performance.
+- Normality test: Conducted Shapiro-Wilk's normality test to evaluate the need to apply scaling on numerical features.
+- User interface: Built an easy-to-use UI, enabling the client to interact with the model.
+
+### Results
+
+- Model with good predictive performance and best feature importance selection based on the client's needs.
+
+Github repository: [Winner horses prediction](https://github.com/gches7/winner_horses.git)
+
+---
+
+## Market Analysis of Consortia in Brazil
+
+<div class="portfolio-gallery">
+  <figure><a href="{{ img }}consortia-1.png"><img src="{{ img }}consortia-1.png" alt="Market Analysis of Consortia in Brazil" loading="lazy"></a></figure>
+  <figure><a href="{{ img }}consortia-2.png"><img src="{{ img }}consortia-2.png" alt="Market Analysis of Consortia in Brazil" loading="lazy"></a></figure>
+  <figure><a href="{{ img }}consortia-3.png"><img src="{{ img }}consortia-3.png" alt="Market Analysis of Consortia in Brazil" loading="lazy"></a></figure>
+</div>
+
+This project presents a comprehensive analysis of the consortia market in Brazil based on public data from IBGE and Central Bank of Brazil, highlighting the main administrators, the most financed goods, and market trends. The study utilizes data analysis and Business Intelligence (BI) techniques to identify key industry patterns and provide actionable insights.
+
+### Key techniques applied
+
+- Exploratory Data Analysis (EDA): Identification of trends in consortia participation and administrator performance.
+- Time Series Analysis: Evaluation of +61% growth in consortia adoption (2020-2024) due to macroeconomic factors.
+- Market Segmentation: Classification of the most popular financed goods and regional market trends.
+- Linear Regression: Identify data behavior throughout time.
+
+View the full document: [Market Analysis of Consortia in Brazil](https://drive.google.com/file/d/1VG4uTklaXDe9uhPHK2cVNHoW-EkwR-SI/view?usp=sharing)\\
+Github repository: [Consortia in Brazil](https://github.com/gches7/consortia_brazil.git)\\
+*Available temporarily only in Portuguese (translation in progress).*
+
+---
+
+## London Real State Management Dashboard
+
+<div class="portfolio-gallery single">
+  <figure><a href="{{ img }}london-dashboard.png"><img src="{{ img }}london-dashboard.png" alt="London Real State Management Dashboard" loading="lazy"></a></figure>
+</div>
+
+Sample dashboard built with public London real estate data on Google Looker Studio.
+
+- Data filtering and visualization.
+- Exploratory analysis.
+
+Dashboard: [London Real Estate Management Dashboard](https://lookerstudio.google.com/reporting/d4933993-be68-4135-a14c-edf05d436e0e)\\
+Data: [Houses in London (Kaggle)](https://www.kaggle.com/datasets/oktayrdeki/houses-in-london)
+
+</div>
