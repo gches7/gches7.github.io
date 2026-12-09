@@ -93,6 +93,7 @@ Awards
 ======
 
 Brazilian National Physics Tournament Silver Medal, 2023
+
 Brazilian Public Schools Mathematics Olympiad Honorable Mention, 2018
 
 </div>

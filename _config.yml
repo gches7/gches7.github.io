@@ -23,7 +23,7 @@ repository               : "gches7/gches7.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "perfil.jpg"
   name             : "Gabriel Ché"
   pronouns         : # example: "she/her"
   bio              : "Data science and applied mathematics for business problems. Quantitative finance, optimization and statistics."
