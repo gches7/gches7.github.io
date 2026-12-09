@@ -9,6 +9,40 @@ author_profile: true
 
 <div class="portfolio" markdown="1">
 
+## Robustness of the Brazilian Domestic Air Network
+
+<div class="portfolio-gallery">
+  <figure><a href="{{ img }}air-network-articulation.png"><img src="{{ img }}air-network-articulation.png" alt="Articulation points of the Brazilian air network" loading="lazy"></a><figcaption>The 18 articulation points: the 2-connected core in the center, and the airports that lose all connection if the articulation of the same color fails</figcaption></figure>
+  <figure><a href="{{ img }}air-network-graph.png"><img src="{{ img }}air-network-graph.png" alt="Graph of the Brazilian domestic air network" loading="lazy"></a><figcaption>The full network: 176 airports and 964 routes</figcaption></figure>
+</div>
+
+This project combines graph theory with real data to measure how robust the Brazilian domestic air network is and which airports pose the greatest risk of disconnection. The theoretical part proves Menger's Theorem (the equivalence between independent paths and separating sets) and derives it from the Max-Flow Min-Cut Theorem. The applied part models the 2025 network as a graph with **176 airports and 964 routes**, built from **over 1 million flight records** from ANAC's (Brazilian Civil Aviation Agency) public data.
+
+### Key techniques applied
+
+- Graph connectivity: computed vertex and edge connectivity, verified Whitney's inequality κ(G) ≤ λ(G) ≤ δ(G), and decomposed the network into 2-connected blocks and articulation points.
+- Menger's Theorem: computed the maximum number of internally disjoint paths for all **14,436 airport pairs** without a direct flight, using max flow on an auxiliary network where each vertex is split into an in/out arc of capacity 1.
+- Max-Flow Min-Cut: ran the Edmonds-Karp algorithm (O(nm²), independent of capacities) between the five largest hubs, using the number of flights per route as capacity.
+- Flow decomposition: implemented the decomposition lemma from scratch (BFS and bottleneck subtraction) to turn edge flows into explicit s–t paths, since NetworkX returns only the flow on each edge.
+- Failure simulation: removed each airport and counted the pairs left without any route, $$\binom{n-1}{2} - \sum_i \binom{\lvert C_i \rvert}{2}$$, where $$C_i$$ are the connected components of $$G - v$$.
+- Betweenness centrality and operational metrics (cancellation rate, airline concentration, median delay).
+- Performance: built the auxiliary and residual networks once and reused them across all 14,436 max-flow computations.
+
+### Key findings
+
+- Traffic volume and structural criticality are different things. Guarulhos and Congonhas each handle about a quarter of all flights, but their failure barely disconnects the network. Manaus handles only 3% of flights, yet its failure leaves the most airport pairs (1,194) without any route.
+- The network has a robust 2-connected core and a fragile periphery: 33 airports hang on a single articulation point, and 36.1% of the pairs without a direct flight depend on a single intermediate airport.
+- Inside the core there are 8 to 27 independent routes between airports, so at least eight airports would have to fail at once to cut these connections.
+- Hidden bottlenecks: some airports have several routes, but all of them go through the same hub, so they have only one independent path.
+- Max flow between hubs is limited by the endpoints, not by the interior of the network. Each pair's flow spreads over 66 to 306 paths, and the direct flight carries at most 16.6% of it.
+- At Viracopos, 92.5% of flights belong to a single airline, a concentration risk that the topology alone does not show.
+
+Github repository: [Brazilian Air Network Robustness](https://github.com/gches7/malha_aerea_nacional)\\
+Full report: [Report (PDF)](https://github.com/gches7/malha_aerea_nacional/blob/main/relatorio.pdf)\\
+*Group project. The report and repository are in Portuguese.*
+
+---
+
 ## Strategic Cocoa Market Analysis
 
 <div class="portfolio-media-side" markdown="1">

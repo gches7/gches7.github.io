@@ -19,6 +19,7 @@ What I work on
 
 Selected projects
 ======
+- **[Robustness of the Brazilian Domestic Air Network](https://github.com/gches7/malha_aerea_nacional)**: graph theory (Menger's Theorem, Max-Flow Min-Cut, Edmonds-Karp) applied to over 1 million flights in 2025 to find the airports whose failure would disconnect the network.
 - **[Quantitative Risk Analysis and Valuation of C&A (CEAB3)](https://drive.google.com/file/d/1IrxVDGm29UfuHW1h3aM5qhUEqtzmMEpk/view?usp=sharing)**: DCF valuation, risk models and Monte Carlo simulation of a Brazilian apparel retailer.
 - **[Strategic Cocoa Market Analysis](https://github.com/gches7/cocoa_market_research)**: study of the Brazilian and global cocoa markets with time series decomposition, correlation and regression.
 - **[Marketing Funnel Optimizer](https://github.com/gches7/funnel_optimizer)**: linear programming model that allocates budget across a digital product launch funnel.
