@@ -58,6 +58,42 @@
   }
 }
 
+/* Image in a narrow column beside the text (for tall, portrait images). */
+.portfolio-media-side {
+  display: grid;
+  grid-template-columns: minmax(160px, 240px) 1fr;
+  gap: 1.5em;
+  align-items: start;
+  margin: 1em 0;
+
+  .portfolio-media {
+    margin: 0;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--global-border-color);
+    border-radius: 4px;
+  }
+
+  .portfolio-media-text > :first-child {
+    margin-top: 0;
+  }
+}
+
+@include breakpoint(max-width $small) {
+  .portfolio-media-side {
+    grid-template-columns: 1fr;
+
+    .portfolio-media {
+      max-width: 240px;
+      margin: 0 auto;
+    }
+  }
+}
+
 .portfolio-steps {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
