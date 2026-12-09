@@ -17,7 +17,7 @@ Requirements:
 - Python 3 with [Pillow](https://python-pillow.org) (`pip install Pillow`)
 - A TrueType font; defaults to DejaVu Sans (`/usr/share/fonts/truetype/dejavu`),
   override with the `FONT_DIR` environment variable
-- The site favicon at `images/favicon-512x512.png` (already in the template);
+- The site favicon at `images/lucide-sigma.ico`;
   it is composited as the card logo
 
 The output is byte-reproducible for a given Pillow/font version and is committed

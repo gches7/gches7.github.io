@@ -3,8 +3,8 @@
 
 Pillow-only, byte-reproducible. Clean academic card matching the template:
 white ground, #36c link-blue accent (the site's favicon/icon color), the site's
-actual favicon logo (images/favicon-512x512.png, the OOjs "academic-progressive"
-icon used across the template), title + subtitle + content pills + domain chip.
+actual favicon logo (images/lucide-sigma.ico, the Lucide "sigma"
+icon), title + subtitle + content pills + domain chip.
 
 Usage:
     python3 scripts/make-og-image.py
@@ -49,7 +49,7 @@ def main():
     f_domain = font(30, bold=True)
 
     # Official site logo (top-right): composite the template's real favicon
-    logo_path = os.path.join(REPO_ROOT, "images", "favicon-512x512.png")
+    logo_path = os.path.join(REPO_ROOT, "images", "lucide-sigma.ico")
     if os.path.exists(logo_path):
         logo = Image.open(logo_path).convert("RGBA")
         logo.thumbnail((210, 210), Image.Resampling.LANCZOS)
