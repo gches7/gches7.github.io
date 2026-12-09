@@ -88,6 +88,7 @@
    ========================================================================== */
 
 .cv {
+  h1,
   h2 {
     margin-top: 1.5em;
     padding-bottom: 0.2em;
@@ -101,21 +102,30 @@
   }
 }
 
-.cv-entry {
-  margin-bottom: 1em;
-}
-
 .cv-entry-title {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 0 1em;
-  margin-bottom: 0.3em;
+  position: relative;
+  margin: 1em 0 0.3em;
+  padding-right: 11em;
 }
 
 .cv-date {
+  position: absolute;
+  top: 0;
+  right: 0;
   color: var(--global-text-color-light);
   white-space: nowrap;
+}
+
+/* On narrow screens the date drops below the title instead of beside it. */
+@include breakpoint(max-width $small) {
+  .cv-entry-title {
+    padding-right: 0;
+  }
+
+  .cv-date {
+    position: static;
+    display: block;
+  }
 }
 
 .cv-skills {
