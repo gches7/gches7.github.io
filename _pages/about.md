@@ -30,7 +30,7 @@ See the full list on the [Finance](/finance/), [Data Science](/data-science/) an
 
 Tools
 ======
-Python, Excel, JavaScript, Streamlit, Google Looker Studio.
+Python, Julia, R, Excel, Streamlit, Google Looker Studio.
 
 Contact
 ======
