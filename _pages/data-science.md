@@ -108,20 +108,21 @@ Github repository: [Marketing funnel optimizer](https://github.com/gches7/funnel
   <figure><a href="{{ img }}culture.png"><img src="{{ img }}culture.png" alt="Organizational Culture Diagnosis Automation" loading="lazy"></a></figure>
 </div>
 
-An implementation of Richard Barrett's methodology on internal organizational culture survey requested by a HR consulting company. The survey aims to identify key flaws and points to improve organizational culture and better work environment on companies.
+A web app built for an HR consulting firm to automate the reporting of its organizational culture survey, based on Richard Barrett's methodology. Consultants upload the raw survey export, and the app turns hundreds of Likert-scale answers into the charts used in the client's culture diagnosis. These show the strengths and weak points of the culture and work environment of each business unit.
 
 ### Key techniques applied
 
-- Plotting: designing and personalizing previous built graphs according to client's needs.
-- Recursive matricial operations: designed and implemented an recursive logic to store respondents' scores (recognizing  dynamically questions blocks) and apply matricial operations to get to their final score on the diagnosis.
-- Report automation.
-- ETL.
+- ETL: reads the raw Excel export with openpyxl and pandas, cleans it, splits responses by business unit and arranges the 47 questions into 16 thematic groups.
+- Scoring: totals answers and percentages for each question, group and unit, and computes a 0–10 favorability score (share of "agree" and "strongly agree") to rank the groups.
+- Data visualization: matplotlib charts (answer breakdown per question group, group totals, score rankings) redesigned from the firm's previous report to fit the client's needs.
+- Report automation: exports the charts for one unit or all units to PDF and merges them into one report with pypdf, ready to download or send by email.
+- Web app: a Streamlit interface with user login and a filter by business unit.
 
 ### Results
 
-- Turned 8h of work to build the report into 3 minutes to use a web tool and get the diagnosis results.
-- Enhanced visualizations compared to the previous version of the report.
-- Provided a more flexible multiplatform web tool to report the company diagnosis.
+- Cut report production from about 8 hours of manual work to about 3 minutes.
+- Cleaner, more consistent charts than the previous version of the report.
+- A browser-based tool consultants can use on any device, with nothing to install.
 
 ---
 
