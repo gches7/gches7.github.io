@@ -49,25 +49,26 @@ Full report: [Report (PDF)](https://github.com/gches7/malha_aerea_nacional/blob/
 <figure class="portfolio-media" markdown="0"><a href="{{ img }}cocoa.png"><img src="{{ img }}cocoa.png" alt="Strategic Cocoa Market Analysis" loading="lazy"></a></figure>
 <div class="portfolio-media-text" markdown="1">
 
-This project delivers an in-depth analysis of the cocoa market in Brazil and globally, demonstrating a real-world application of statistical modeling, time series forecasting, and BI methodologies in market analysis to extract actionable insights from public data from IBGE (Brazilian Institute of Geography and Statistics). It highlights how data-driven insights optimize decision-making in agriculture and commodity markets.
+A data-driven market study of Brazil's position during the 2024 cocoa price boom, when New York futures passed their 1977 record. I combined four public data sources (IBGE's monthly crop survey (LSPA), the 2017 Agricultural Census, municipal crop data and cocoa futures prices) to answer four questions. Is Brazilian production growing? Does more planted area lead to higher yields? Are there seasonal patterns? Who are the producers? The result is a 24-page report for producers and investors.
 
 ### Key techniques applied
 
-- Descriptive Statistics: Calculating mean, standard deviation, and variation coefficients to assess production stability.
-- Pearson Correlation: Identifying dependencies between key variables, such as planted area, yield, and climate conditions.
-- Time Series Analysis & Seasonality Detection: Decomposing historical data (additive model) and applying partial autocorrelation function to uncover cyclical production patterns and price fluctuations.
-- Linear Regression: Identify data behavior throughout time.
+- Data integration: IBGE tables plus futures prices pulled through an API (quantmod), cleaned and turned into monthly time series with the tidyverse.
+- Hypothesis testing: Pearson correlation tests with p-values, 95% confidence intervals and Bayes factors (ggstatsplot) on 59 months of data.
+- Trend modeling: linear regression (OLS) with confidence bands for production and yield.
+- Time series analysis: additive decomposition, differencing and ACF/PACF, applied to both crop and price series to check whether seasonal patterns are statistically significant.
+- Descriptive statistics and visualization: growth rates and coefficients of variation, shown in ggplot2/patchwork panels made for the report.
 
-### Key findings
+### Results
 
-- Main seasonality cycles through the year.
-- Planted area, yield and stock prices are signaling a sector rebound.
-- Climate variability (El Niño) and crop diseases significantly impact productivity.
-- Cocoa prices surged +191% in 2024, driven by global production deficits.
+- Production grew 19.5% and yield 8.7% from 2020 to 2024, while cocoa futures prices rose, which points to a sector recovery.
+- Yield shows no correlation with planted area (r = −0.08, p = 0.55). Growth comes from more land, not from higher productivity, so technology such as disease-resistant clones and crop monitoring is the main lever for Brazil.
+- The yield trend turns downward in 2023, the El Niño year, as a record global supply deficit pushed prices up as much as 191% in 2024.
+- Family farms make up 79% of establishments but produce about 49% of the output, and only 2.6% of establishments belong to a cooperative.
 
-View the full document: [Strategic Cocoa Market Analysis](https://drive.google.com/file/d/1or0s4yDLC_Hnp4a_rs4mmQGiF3iHw91w/view?usp=sharing)\\
+View the full report: [Strategic Cocoa Market Analysis](https://drive.google.com/file/d/1or0s4yDLC_Hnp4a_rs4mmQGiF3iHw91w/view?usp=sharing)\\
 Github repository: [Cocoa Market Research](https://github.com/gches7/cocoa_market_research.git)\\
-*Available temporarily only in Portuguese (translation in progress).*
+Statistical analysis, R code and writing by me; report design by João Fenuchi. Report and repository in Portuguese.
 
 </div>
 </div>
