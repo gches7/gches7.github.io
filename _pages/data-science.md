@@ -75,6 +75,39 @@ Statistical analysis, R code and writing by me; report design by João Fenuchi. 
 
 ---
 
+## Sales Dashboard and Demand Planning
+
+<div class="portfolio-gallery">
+  <figure><a href="{{ img }}sales-dashboard.png"><img src="{{ img }}sales-dashboard.png" alt="Sales dashboard overview with key indicators and monthly revenue" loading="lazy"></a><figcaption>Overview: key indicators and monthly revenue</figcaption></figure>
+  <figure><a href="{{ img }}sales-map.png"><img src="{{ img }}sales-map.png" alt="Map and ranking of orders by Brazilian region" loading="lazy"></a><figcaption>Where demand comes from: orders by region</figcaption></figure>
+  <figure><a href="{{ img }}sales-weekday.png"><img src="{{ img }}sales-weekday.png" alt="Average daily revenue by day of the week" loading="lazy"></a><figcaption>Average daily revenue by weekday (BRL thousand): Sunday is 42% below Wednesday</figcaption></figure>
+  <figure><a href="{{ img }}sales-forecast.png"><img src="{{ img }}sales-forecast.png" alt="Monthly revenue history and two-month forecast" loading="lazy"></a><figcaption>Two-month revenue forecast, with the typical error range</figcaption></figure>
+</div>
+
+When does demand rise and fall, where does it come from, and what should the business expect next? This project turns 18 months of sales records (**85,000 orders** across five regions and three sales channels) into answers that support decisions on inventory, delivery capacity and budget. Leaders get a one-page summary and a live dashboard they can explore on their own. Technical readers get the code and the tests behind the forecast.
+
+### Key findings
+
+- **Weekends need a different plan.** Sunday revenue is 42% lower than Wednesday's. Customers place fewer orders, but spend about the same on each one.
+- **One staffing rule can fit every region.** The Southeast gets about seven times more orders than the North, yet demand follows almost the same weekly pattern everywhere.
+- **Revenue depends on a few sources.** The app brings in 55% of sales, and electronics generate 61% of revenue from only 14% of orders.
+- **The business is growing, with clear peaks.** Revenue in the first half of 2026 was 23% higher than a year earlier. It peaked in November and December and was lowest in February.
+
+### Key techniques applied
+
+- Interactive dashboard: a Streamlit and Plotly app with four views (overview, geography, products and channels, seasonality and planning), shared filters and CSV upload.
+- Demand forecasting: a two-month projection of revenue, orders and items using a weighted moving average.
+- Forecast validation: rolling-origin backtesting, where each prediction uses only the data available at that point. The average revenue error was 11.9% one month ahead, against 14.2% for the historical average. Two months ahead, the two methods performed about the same, so the forecast is a planning reference, not a guarantee.
+- Data quality: automated checks for missing values, duplicates and invalid records, reported inside the app.
+- Executive communication: insights, automation proposals and recommendations condensed into a single page.
+
+Live dashboard: [Sales Dashboard](https://dash-vendas-n8nsuahpvbzecdfdhgjndr.streamlit.app/)\\
+One-page summary: [Executive one-pager (PDF)](https://github.com/gches7/sales_demand_dashboard/blob/main/onepager_vendas.pdf)\\
+Github repository: [Sales Demand Dashboard](https://github.com/gches7/sales_demand_dashboard)\\
+*Based on a technical case with fictional data. The dashboard, one-pager and repository are in Portuguese.*
+
+---
+
 ## Marketing Funnel Optimizer
 
 <div class="portfolio-media-side" markdown="1">
@@ -172,21 +205,5 @@ This project presents a comprehensive analysis of the consortia market in Brazil
 View the full document: [Market Analysis of Consortia in Brazil](https://drive.google.com/file/d/1VG4uTklaXDe9uhPHK2cVNHoW-EkwR-SI/view?usp=sharing)\\
 Github repository: [Consortia in Brazil](https://github.com/gches7/consortia_brazil.git)\\
 *Available temporarily only in Portuguese (translation in progress).*
-
----
-
-## London Real State Management Dashboard
-
-<div class="portfolio-gallery single">
-  <figure><a href="{{ img }}london-dashboard.png"><img src="{{ img }}london-dashboard.png" alt="London Real State Management Dashboard" loading="lazy"></a></figure>
-</div>
-
-Sample dashboard built with public London real estate data on Google Looker Studio.
-
-- Data filtering and visualization.
-- Exploratory analysis.
-
-Dashboard: [London Real Estate Management Dashboard](https://lookerstudio.google.com/reporting/d4933993-be68-4135-a14c-edf05d436e0e)\\
-Data: [Houses in London (Kaggle)](https://www.kaggle.com/datasets/oktayrdeki/houses-in-london)
 
 </div>
