@@ -75,6 +75,11 @@ Quantitative Research & Projects
 
 - Developing a CEAB3 valuation framework combining CAPM, WACC, VaR, beta, volatility, maximum drawdown, 5,000+ Monte Carlo scenarios, DCF/FCFF, and sensitivity analysis; also developed a DI1F28 interest-rate-futures investment thesis from macroeconomic scenarios.
 
+**Robustness of the Brazilian Air Network \| Group Project, FGV** <span class="cv-date">Nov 2026</span>
+{: .cv-entry-title}
+
+- Identified the 18 airports whose individual failure disconnects the domestic network, with Manaus (3% of flights) the most critical; built a graph of 176 airports and 964 routes from 1M+ ANAC flight records in Python (NetworkX), applying graph theory (Menger's Theorem), maximum flow (Edmonds-Karp), and failure simulation.
+
 **Macro-Momentum Portfolio \| Itau Asset Quant AI Challenge**
 {: .cv-entry-title}
 
@@ -83,9 +88,10 @@ Quantitative Research & Projects
 Technical Skills
 ======
 
-- **Quantitative:** Operations Research, Optimization, Mathematical Modeling, Statistical Analysis, Time Series, Forecasting, Risk Modeling, Monte Carlo Simulation, DCF Valuation, Machine Learning, Fixed Income
-- **Programming:** Python, SQL, R, Julia, C++, Octave/MATLAB; Pandas, NumPy, scikit-learn, PuLP, Jupyter
+- **Quantitative:** Operations Research, Graph Theory, Network Flows, Optimization, Mathematical Modeling, Statistical Analysis, Time Series, Forecasting, Risk Modeling, Monte Carlo Simulation, DCF Valuation, Machine Learning, Fixed Income
+- **Programming:** Python, SQL, R, Julia, C++, Octave/MATLAB; Pandas, NumPy, scikit-learn, PuLP, NetworkX, Plotly, Jupyter
 - **Data & BI:** PostgreSQL, MySQL, Excel (Advanced), Power BI, Looker Studio, ETL, Streamlit, R Shiny, AWS EC2 / VPS, Parquet
+- **AI-assisted development:** Claude Code, GitHub Copilot (prototyping, testing, refactoring and code review)
 - **Languages:** English (Fluent), Spanish (Intermediate), Arabic (Basic)
 {: .cv-skills}
 
